@@ -255,7 +255,7 @@ const PROJECTS = [
       "Deep Learning",
     ],
     impact: "≈94% Directional Accuracy",
-    github: SOCIAL_LINKS.github,
+    github: "https://github.com/radha-gohil/TradeSync",
   },
 
   {
