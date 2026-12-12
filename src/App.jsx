@@ -307,7 +307,7 @@ const PROJECTS = [
       "RAG",
     ],
     impact: "Resume Analysis • Semantic Retrieval • RAG",
-    github: "https://github.com/radha-gohil",
+    
   },
   {
     title: "Multiple Face Attendance System",
@@ -328,7 +328,7 @@ const PROJECTS = [
       "Deep Learning",
     ],
     impact: "30–35 Faces Simultaneously",
-    github: "https://github.com/radha-gohil",
+    
   },
 ];
 
