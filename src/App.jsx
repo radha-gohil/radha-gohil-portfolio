@@ -208,6 +208,59 @@ const renderIcon = (name, size = 20, style = {}) => {
 
 const PROJECTS = [
   {
+    title: "EVFlow – Intelligent EV Supply Chain Management Platform",
+    category: "AI Engineering & Supply Chain",
+    description:
+      "A full-stack intelligent EV supply chain platform that connects inventory planning, supplier-risk prediction, procurement recommendations, and shipment tracking into one workflow.",
+    bullets: [
+      "Manages a structured supply-chain dataset covering 45 components, 27 suppliers, 7 vehicle models, and 2,000 purchase orders.",
+      "Uses XGBoost-based supplier-risk prediction and multi-criteria evaluation to support supplier selection and procurement recommendations.",
+      "Automates the procurement journey from BOM-based stock-shortage analysis and supplier ranking to purchase-order creation and simulated shipment tracking.",
+      "Integrates Graph-RAG with Neo4j to analyze relationships among vehicles, components, suppliers, and purchase orders.",
+      "Connects the workflow through a FastAPI backend, React frontend, and PostgreSQL database.",
+    ],
+    tech: [
+      "Python",
+      "FastAPI",
+      "React.js",
+      "PostgreSQL",
+      "XGBoost",
+      "Graph-RAG",
+      "Neo4j",
+      "SQLAlchemy",
+    ],
+    impact: "45 Components • 27 Suppliers • 2,000 POs",
+    github:
+      "https://github.com/radha-gohil/INTELLIGENT-SUPPLY-CHAIN-MANAGEMENT-PLATFORM-FOR-ELECTRIC-VEHICLE-MANUFACTURING",
+    featured: true,
+  },
+  {
+    title: "Stock Market Website (TradeSync)",
+    category: "AI-Powered Trading & Full Stack",
+    description:
+      "A full-stack stock-market website with a graphical interface and dashboard for an automated trading bot, combining AI-based predictive modelling, market-data processing, and trade-execution logic.",
+    bullets: [
+      "Created the graphical user interface and dashboard for an automated trading workflow on a full-stack stock-market platform.",
+      "Integrated the Gemini API to support trade-execution logic and real-time market-data processing.",
+      "Used AI-based predictive modelling to evaluate market direction across ten stocks, reporting approximately 94% average directional accuracy in the project evaluation.",
+      "Combined backend services, frontend components, and Firebase as part of the application stack.",
+    ],
+    tech: [
+      "Python",
+      "Django",
+      "Tailwind CSS",
+      "HTML",
+      "React",
+      "Firebase",
+      "Gemini API",
+      "Deep Learning",
+    ],
+    impact: "≈94% Directional Accuracy • 10 Stocks",
+    // Until a dedicated TradeSync repository is confirmed, link to the GitHub profile.
+    github: "https://github.com/radha-gohil/TradeSync",
+    featured: true,
+  },
+  {
     title: "Sentinel-X – AI-Driven Cybersecurity Platform",
     category: "AI & Cybersecurity",
     description:
@@ -233,55 +286,49 @@ const PROJECTS = [
     impact: "96.96% Accuracy • 99.51% ROC-AUC",
     github: "https://github.com/radha-gohil/cybersecurity",
   },
-
   {
-    title: "Stock Market Website (TradeSync)",
-    category: "Deep Learning",
+    title: "RAG-Based Placement Preparation Assistant",
+    category: "Generative AI",
     description:
-      "A full-stack AI-powered stock market platform combining interactive dashboards, market intelligence, automated trading workflows, and predictive modeling.",
+      "An intelligent placement-preparation assistant that analyzes resumes, identifies skill gaps, retrieves relevant learning resources, and generates personalized interview-preparation plans using LLM-powered retrieval workflows.",
     bullets: [
-      "Built an interactive dashboard and graphical interface for an automated trading workflow.",
-      "Integrated Gemini API capabilities with market-data processing and intelligent analysis.",
-      "Achieved approximately 94% average directional accuracy across ten stocks using AI-based predictive modeling.",
+      "Analyzes candidate resumes and identifies missing skills relevant to selected target roles.",
+      "Uses Hugging Face embeddings and FAISS vector search to retrieve semantically relevant preparation resources.",
+      "Generates personalized interview-preparation guidance and learning plans through LLM-powered workflows.",
     ],
     tech: [
       "Python",
-      "Django",
-      "React",
-      "Tailwind CSS",
-      "HTML",
-      "Firebase",
-      "Gemini API",
+      "LangChain",
+      "FAISS",
+      "Hugging Face",
+      "Groq API",
+      "Streamlit",
+      "NLP",
+      "RAG",
+    ],
+    impact: "Resume Analysis • Semantic Retrieval • RAG",
+    github: "https://github.com/radha-gohil",
+  },
+  {
+    title: "Multiple Face Attendance System",
+    category: "Computer Vision",
+    description:
+      "A real-time multi-face attendance system designed to detect and recognize multiple students simultaneously in classroom environments.",
+    bullets: [
+      "Recognizes approximately 30–35 faces simultaneously in real-time classroom scenarios.",
+      "Uses computer-vision techniques for automated attendance and multi-person recognition.",
+      "Provides an interface for viewing attendance results and system output.",
+    ],
+    tech: [
+      "Python",
+      "OpenCV",
+      "YOLO",
+      "Face Recognition",
+      "Streamlit",
       "Deep Learning",
     ],
-    impact: "≈94% Directional Accuracy",
-    github: "https://github.com/radha-gohil/TradeSync",
-  },
-
-  {
-    title: "EVFlow – Intelligent EV Supply Chain Management Platform",
-    category: "AI & Supply Chain",
-    description:
-      "A full-stack EV supply chain platform managing components, suppliers, vehicle models, purchase orders, supplier-risk prediction, and intelligent procurement workflows.",
-    bullets: [
-      "Manages 45 components, 27 suppliers, 7 vehicle models, and 2,000 purchase orders.",
-      "Uses XGBoost-based supplier-risk prediction and multi-criteria procurement recommendations.",
-      "Automates procurement from BOM-based stock-shortage analysis and supplier ranking to purchase-order creation and simulated shipment tracking.",
-      "Integrates Graph-RAG to analyze relationships across vehicles, components, suppliers, and orders.",
-    ],
-    tech: [
-      "Python",
-      "FastAPI",
-      "React.js",
-      "PostgreSQL",
-      "XGBoost",
-      "Graph-RAG",
-      "Neo4j",
-      "SQLAlchemy",
-    ],
-    impact: "45 Components • 27 Suppliers • 2,000 POs",
-    github:
-      "https://github.com/radha-gohil/INTELLIGENT-SUPPLY-CHAIN-MANAGEMENT-PLATFORM-FOR-ELECTRIC-VEHICLE-MANUFACTURING",
+    impact: "30–35 Faces Simultaneously",
+    github: "https://github.com/radha-gohil",
   },
 ];
 
@@ -290,6 +337,24 @@ const PROJECTS = [
 // ============================================================
 
 const EXPERIENCE = [
+  {
+    date: "07/2026 - 10/2026",
+    role: "Project Trainee – AI & Software Development",
+    company: "L&T Mindtree (LTIMindtree)",
+    bullets: [
+      "Designed and developed Sentinel-X, an AI-powered cybersecurity platform integrating ensemble machine-learning models, Graph-RAG, and multi-agent AI for threat detection, investigation, and incident-response support.",
+      "Developed EVFlow, an intelligent EV supply-chain platform managing 45 components, 27 suppliers, and 2,000 purchase orders, with XGBoost-based supplier-risk prediction, Graph-RAG, and automated procurement workflows.",
+    ],
+    tech: [
+      "Python",
+      "Machine Learning",
+      "Generative AI",
+      "Graph-RAG",
+      "FastAPI",
+      "React",
+      "XGBoost",
+    ],
+  },
   {
     date: "01/2025 - 03/2025",
     role: "Data Analytics & Machine Learning Intern",
@@ -349,6 +414,8 @@ const SKILLS_CATEGORIES = [
       "EDA",
       "Data Preprocessing",
       "Predictive Modeling",
+      "PyTorch",
+      "XGBoost",
     ],
   },
 
@@ -364,6 +431,11 @@ const SKILLS_CATEGORIES = [
       "FAISS",
       "LLMs",
       "HuggingFace",
+      "Graph-RAG",
+      "Prompt Engineering",
+      "Multi-Agent Systems",
+      "Groq API",
+      "Gemini API",
     ],
   },
 
@@ -390,6 +462,9 @@ const SKILLS_CATEGORIES = [
       "PostgreSQL",
       "SQL",
       "REST APIs",
+      "Neo4j",
+      "SQLite",
+      "SQLAlchemy",
     ],
   },
 
@@ -429,11 +504,14 @@ const TECH_STACK = [
   "PYTHON",
   "MACHINE LEARNING",
   "GENERATIVE AI",
-  "RAG",
-  "LANGCHAIN",
+  "AGENTIC AI",
+  "RAG & GRAPH-RAG",
+  "PYTORCH",
+  "XGBOOST",
   "FASTAPI",
+  "REACT",
   "POSTGRESQL",
-  "POWER BI",
+  "NEO4J",
   "DOCKER",
   "GIT",
 ];
@@ -465,6 +543,7 @@ export default function App() {
         "hero",
         "about",
         "projects",
+        "ai-expertise",
         "experience",
         "skills",
         "education",
@@ -530,7 +609,7 @@ export default function App() {
     };
 
     const timer1 = setTimeout(
-      () => animate(0, 95, 1800, setNeoVal),
+      () => animate(0, 96, 1800, setNeoVal),
       250
     );
 
@@ -540,7 +619,7 @@ export default function App() {
     );
 
     const timer3 = setTimeout(
-      () => animate(0, 35, 1700, setFacesVal),
+      () => animate(0, 2000, 1700, setFacesVal),
       750
     );
 
@@ -648,6 +727,7 @@ export default function App() {
               "Home",
               "About",
               "Projects",
+              "AI Expertise",
               "Experience",
               "Skills",
               "Education",
@@ -656,7 +736,9 @@ export default function App() {
               const id =
                 label === "Home"
                   ? "hero"
-                  : label.toLowerCase();
+                  : label === "AI Expertise"
+                    ? "ai-expertise"
+                    : label.toLowerCase();
 
               return (
                 <a
@@ -709,11 +791,11 @@ export default function App() {
             <div className="hero-content">
               <div className="availability">
                 <span className="availability-dot"></span>
-                Open to Data Science & AI Opportunities
+                Open to AI Engineer • Generative AI • AI FDE Opportunities
               </div>
 
               <div className="hero-eyebrow">
-                DATA SCIENCE • ARTIFICIAL INTELLIGENCE
+                AI ENGINEERING • GENERATIVE AI • AGENTIC SYSTEMS
               </div>
 
               <h1>
@@ -724,22 +806,23 @@ export default function App() {
               </h1>
 
               <h2 className="hero-role">
-                Data Science & AI Enthusiast
+                AI Engineer | Generative AI | Agentic AI
               </h2>
 
               <p className="subtitle">
-                I build intelligent systems using Machine
-                Learning, Generative AI, RAG, Agentic AI,
-                analytics, and full-stack technologies to
-                transform data into practical solutions.
+                I build end-to-end AI applications by combining
+                machine learning, LLMs, RAG, multi-agent
+                workflows, APIs, databases, and full-stack
+                engineering to solve practical business problems.
               </p>
 
               <div className="hero-specialties">
-                <span>Machine Learning</span>
                 <span>Generative AI</span>
-                <span>RAG</span>
                 <span>Agentic AI</span>
-                <span>Data Analytics</span>
+                <span>LLM Integration</span>
+                <span>RAG & Graph-RAG</span>
+                <span>FastAPI</span>
+                <span>Machine Learning</span>
               </div>
 
               <div className="location-line">
@@ -826,7 +909,7 @@ export default function App() {
                 </span>
 
                 <span className="metric-label">
-                  NEO Classifier Accuracy
+                  EMBER Malware Classifier Accuracy
                 </span>
               </div>
 
@@ -849,11 +932,11 @@ export default function App() {
 
               <div className="telemetry-card telemetry-3">
                 <span className="metric-val">
-                  {facesVal}+
+                  {facesVal.toLocaleString()}
                 </span>
 
                 <span className="metric-label">
-                  Concurrent Face Tracking
+                  EVFlow Purchase Orders
                 </span>
               </div>
             </div>
@@ -911,50 +994,55 @@ export default function App() {
               </h2>
 
               <p>
-                Combining data science, artificial
-                intelligence, analytics, and software
-                development to build practical systems.
+                Building practical AI applications through
+                intelligent models, LLM workflows, and full-stack engineering.
               </p>
             </div>
 
             <div className="about-layout">
               <div className="about-text card reveal">
                 <p>
-                  I am currently pursuing a Master of
-                  Technology in Artificial Intelligence and
-                  Data Science at Vellore Institute of
-                  Technology, Chennai.
+                  I am pursuing an M.Tech in Artificial
+                  Intelligence and Data Science at Vellore
+                  Institute of Technology, Chennai. My
+                  academic and project work combines AI,
+                  data science, and software engineering.
                 </p>
 
                 <p>
-                  My experience spans machine learning, data
-                  analytics, web scraping, business
-                  intelligence, computer vision, Generative
-                  AI, RAG, and dashboard development.
+                  My recent work includes EVFlow, an
+                  intelligent EV supply-chain platform,
+                  TradeSync, an AI-powered stock-market
+                  application, and Sentinel-X, an AI-driven
+                  cybersecurity prototype.
                 </p>
 
                 <p>
-                  Through internships and projects, I have
-                  worked with tools including Python,
-                  Pandas, NumPy, Power BI, SAP Analytics
-                  Cloud, Django, Streamlit, PostgreSQL,
-                  LangChain, FAISS, Docker, and Kubernetes.
+                  I have hands-on experience with Python,
+                  FastAPI, React, PostgreSQL, machine
+                  learning, Generative AI, LLM APIs,
+                  RAG, Graph-RAG, and multi-agent workflows,
+                  alongside analytics tools such as Power BI
+                  and SAP Analytics Cloud.
                 </p>
 
                 <p>
-                  I enjoy converting complex datasets and
-                  intelligent models into solutions that
-                  are understandable, usable, and capable
-                  of solving real-world problems.
+                  I enjoy understanding practical business
+                  requirements and translating them into
+                  usable applications by connecting AI
+                  models, APIs, databases, and frontend
+                  experiences. I am particularly interested
+                  in AI Engineering and Forward Deployed
+                  Engineering opportunities.
                 </p>
               </div>
 
               <div className="about-stats reveal">
                 <div className="stat-card">
-                  <span className="stat-number">3</span>
+                  <span className="stat-number">4</span>
 
                   <div>
-                    <strong>Internship Experiences</strong>
+                    <strong>Internship & Trainee Experiences</strong>
                     <p>
                       Data Science, ML & Analytics
                     </p>
@@ -962,12 +1050,12 @@ export default function App() {
                 </div>
 
                 <div className="stat-card">
-                  <span className="stat-number">3+</span>
+                  <span className="stat-number">5</span>
 
                   <div>
                     <strong>Core Projects</strong>
                     <p>
-                      AI, ML, RAG & Computer Vision
+                      AI Engineering, ML, RAG & Computer Vision
                     </p>
                   </div>
                 </div>
@@ -1020,16 +1108,16 @@ export default function App() {
               </h2>
 
               <p>
-                Selected projects demonstrating Generative
-                AI, predictive modeling, computer vision,
-                and full-stack development.
+                Explore my featured work in intelligent
+                supply-chain systems, AI-powered trading,
+                cybersecurity, Generative AI, and computer vision.
               </p>
             </div>
 
             <div className="projects-grid">
               {PROJECTS.map((project, index) => (
                 <article
-                  className="project-card card reveal"
+                  className={`project-card card reveal ${project.featured ? "project-card-featured" : ""}`}
                   key={project.title}
                   style={{
                     transitionDelay: `${index * 90}ms`,
@@ -1040,6 +1128,12 @@ export default function App() {
                       <span className="project-category">
                         {project.category}
                       </span>
+
+                      {project.featured && (
+                        <span className="project-category project-featured-label">
+                          Featured Project
+                        </span>
+                      )}
 
                       <a
                         href={project.github}
@@ -1094,6 +1188,97 @@ export default function App() {
                       Explore GitHub
                       {renderIcon("external", 14)}
                     </a>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ======================================================
+            AI ENGINEERING EXPERTISE
+        ====================================================== */}
+
+        <section
+          id="ai-expertise"
+          className="section-padding section-alt"
+        >
+          <div className="container">
+            <div className="section-header reveal">
+              <span className="section-label">
+                HOW I BUILD
+              </span>
+
+              <h2>
+                AI Engineering{" "}
+                <span className="text-gradient">
+                  Expertise
+                </span>
+              </h2>
+
+              <p>
+                Practical capabilities used to connect AI
+                models with applications, data, and business workflows.
+              </p>
+            </div>
+
+            <div className="skills-grid">
+              {[
+                {
+                  title: "LLM Applications",
+                  icon: "brain",
+                  description:
+                    "LLM API integration, prompt design, structured outputs, and context-aware application workflows.",
+                  skills: ["LLMs", "Prompt Engineering", "Groq API", "Gemini API"],
+                },
+                {
+                  title: "Agentic AI & Orchestration",
+                  icon: "sparkles",
+                  description:
+                    "Multi-agent workflows, task decomposition, tool integration, and AI-assisted decision support.",
+                  skills: ["Agentic AI", "Multi-Agent Systems", "Tool Calling"],
+                },
+                {
+                  title: "RAG & Knowledge Systems",
+                  icon: "database",
+                  description:
+                    "Retrieval-based applications using vector search and graph-based relationship retrieval.",
+                  skills: ["RAG", "Graph-RAG", "FAISS", "Neo4j"],
+                },
+                {
+                  title: "API & Application Integration",
+                  icon: "code",
+                  description:
+                    "Connecting model capabilities to backend services, databases, and user-facing applications.",
+                  skills: ["FastAPI", "REST APIs", "React", "PostgreSQL"],
+                },
+                {
+                  title: "Machine Learning",
+                  icon: "chart",
+                  description:
+                    "Building predictive and classification workflows with data processing and model evaluation.",
+                  skills: ["Scikit-learn", "PyTorch", "XGBoost", "Pandas"],
+                },
+                {
+                  title: "Deployment & Reliability",
+                  icon: "terminal",
+                  description:
+                    "Application packaging, version control, validation, and deployment fundamentals.",
+                  skills: ["Docker", "Kubernetes", "Git", "Debugging"],
+                },
+              ].map((item) => (
+                <article className="skill-card card reveal" key={item.title}>
+                  <div className="skill-heading">
+                    <div className="skill-icon">
+                      {renderIcon(item.icon, 21)}
+                    </div>
+                    <h3>{item.title}</h3>
+                  </div>
+                  <p>{item.description}</p>
+                  <div className="skill-tags">
+                    {item.skills.map((skill) => (
+                      <span key={skill}>{skill}</span>
+                    ))}
                   </div>
                 </article>
               ))}
@@ -1304,7 +1489,7 @@ export default function App() {
                   </p>
 
                   <div className="education-grade">
-                    CGPA • 8.96
+                    CGPA • 8.69
                   </div>
                 </div>
 
@@ -1432,10 +1617,10 @@ export default function App() {
                 </h2>
 
                 <p>
-                  I'm open to opportunities in Data
-                  Science, Machine Learning, Artificial
-                  Intelligence, Generative AI, analytics,
-                  and related technology roles.
+                  I'm open to opportunities in AI
+                  Engineering, Generative AI, Agentic AI,
+                  Machine Learning, and Forward Deployed
+                  Engineering roles.
                 </p>
 
                 <a
