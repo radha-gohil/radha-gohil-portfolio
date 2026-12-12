@@ -13,7 +13,7 @@ const SOCIAL_LINKS = {
 
   // Keep the latest resume inside:
   // public/Radha_Gohil_Resume.pdf
-  resume: "/Radha_Gohil_Resume.pdf",
+  resume: "/Gohil_Radha.pdf",
 };
 
 // ============================================================
@@ -208,27 +208,30 @@ const renderIcon = (name, size = 20, style = {}) => {
 
 const PROJECTS = [
   {
-    title: "RAG-Based Placement Preparation Assistant",
-    category: "Generative AI",
+    title: "Sentinel-X – AI-Driven Cybersecurity Platform",
+    category: "AI & Cybersecurity",
     description:
-      "An intelligent placement preparation assistant that analyzes resumes, identifies skill gaps, retrieves relevant learning resources, and generates personalized interview preparation plans using LLMs.",
+      "An AI-driven Windows endpoint security prototype that detects suspicious activity using rule-based detection, machine learning, deep learning, graph AI, and an EMBER-based malware classifier.",
     bullets: [
-      "Analyzes candidate resumes and detects missing skills relevant to target roles.",
-      "Uses FAISS vector search and HuggingFace embeddings for semantic resource retrieval.",
-      "Generates personalized interview preparation plans through LLM-powered workflows.",
+      "Combines rules, Isolation Forest, Autoencoder, Temporal Transformer, and PyTorch Graph AI for suspicious-activity detection.",
+      "Uses an EMBER-based malware classifier, achieving 96.96% accuracy and 99.51% ROC-AUC on held-out data.",
+      "Integrates a multi-agent LLM workflow with Groq and Graph-RAG, plus a Digital Twin to simulate response actions before recommending one.",
+      "Provides a FastAPI backend and React dashboard for security monitoring and analyst interaction.",
     ],
     tech: [
       "Python",
-      "LangChain",
-      "FAISS",
-      "HuggingFace",
+      "FastAPI",
+      "React",
+      "SQLite",
+      "PyTorch",
+      "Scikit-learn",
+      "Graph-RAG",
       "Groq API",
-      "Streamlit",
-      "NLP",
-      "RAG",
+      "Gemini API",
+      "Multi-Agent AI",
     ],
-    impact: "RAG + LLM Workflow",
-    github: SOCIAL_LINKS.github,
+    impact: "96.96% Accuracy • 99.51% ROC-AUC",
+    github: "https://github.com/radha-gohil/cybersecurity",
   },
 
   {
@@ -256,25 +259,29 @@ const PROJECTS = [
   },
 
   {
-    title: "Multiple Face Attendance System",
-    category: "Computer Vision",
+    title: "EVFlow – Intelligent EV Supply Chain Management Platform",
+    category: "AI & Supply Chain",
     description:
-      "A real-time multi-face attendance system designed to detect and recognize multiple students simultaneously in classroom environments.",
+      "A full-stack EV supply chain platform managing components, suppliers, vehicle models, purchase orders, supplier-risk prediction, and intelligent procurement workflows.",
     bullets: [
-      "Recognizes approximately 30–35 faces simultaneously in real-time classroom scenarios.",
-      "Uses computer vision techniques for automated attendance and multi-person recognition.",
-      "Provides an interface for viewing attendance results and system output.",
+      "Manages 45 components, 27 suppliers, 7 vehicle models, and 2,000 purchase orders.",
+      "Uses XGBoost-based supplier-risk prediction and multi-criteria procurement recommendations.",
+      "Automates procurement from BOM-based stock-shortage analysis and supplier ranking to purchase-order creation and simulated shipment tracking.",
+      "Integrates Graph-RAG to analyze relationships across vehicles, components, suppliers, and orders.",
     ],
     tech: [
       "Python",
-      "OpenCV",
-      "YOLO",
-      "Face Recognition",
-      "Streamlit",
-      "Deep Learning",
+      "FastAPI",
+      "React.js",
+      "PostgreSQL",
+      "XGBoost",
+      "Graph-RAG",
+      "Neo4j",
+      "SQLAlchemy",
     ],
-    impact: "30–35 Faces Simultaneously",
-    github: SOCIAL_LINKS.github,
+    impact: "45 Components • 27 Suppliers • 2,000 POs",
+    github:
+      "https://github.com/radha-gohil/INTELLIGENT-SUPPLY-CHAIN-MANAGEMENT-PLATFORM-FOR-ELECTRIC-VEHICLE-MANUFACTURING",
   },
 ];
 
