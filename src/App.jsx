@@ -286,50 +286,6 @@ const PROJECTS = [
     impact: "96.96% Accuracy • 99.51% ROC-AUC",
     github: "https://github.com/radha-gohil/cybersecurity",
   },
-  {
-    title: "RAG-Based Placement Preparation Assistant",
-    category: "Generative AI",
-    description:
-      "An intelligent placement-preparation assistant that analyzes resumes, identifies skill gaps, retrieves relevant learning resources, and generates personalized interview-preparation plans using LLM-powered retrieval workflows.",
-    bullets: [
-      "Analyzes candidate resumes and identifies missing skills relevant to selected target roles.",
-      "Uses Hugging Face embeddings and FAISS vector search to retrieve semantically relevant preparation resources.",
-      "Generates personalized interview-preparation guidance and learning plans through LLM-powered workflows.",
-    ],
-    tech: [
-      "Python",
-      "LangChain",
-      "FAISS",
-      "Hugging Face",
-      "Groq API",
-      "Streamlit",
-      "NLP",
-      "RAG",
-    ],
-    impact: "Resume Analysis • Semantic Retrieval • RAG",
-    
-  },
-  {
-    title: "Multiple Face Attendance System",
-    category: "Computer Vision",
-    description:
-      "A real-time multi-face attendance system designed to detect and recognize multiple students simultaneously in classroom environments.",
-    bullets: [
-      "Recognizes approximately 30–35 faces simultaneously in real-time classroom scenarios.",
-      "Uses computer-vision techniques for automated attendance and multi-person recognition.",
-      "Provides an interface for viewing attendance results and system output.",
-    ],
-    tech: [
-      "Python",
-      "OpenCV",
-      "YOLO",
-      "Face Recognition",
-      "Streamlit",
-      "Deep Learning",
-    ],
-    impact: "30–35 Faces Simultaneously",
-    
-  },
 ];
 
 // ============================================================
@@ -1050,12 +1006,12 @@ export default function App() {
                 </div>
 
                 <div className="stat-card">
-                  <span className="stat-number">5</span>
+                  <span className="stat-number">3</span>
 
                   <div>
                     <strong>Core Projects</strong>
                     <p>
-                      AI Engineering, ML, RAG & Computer Vision
+                      EVFlow, TradeSync & Sentinel-X
                     </p>
                   </div>
                 </div>
@@ -1109,8 +1065,8 @@ export default function App() {
 
               <p>
                 Explore my featured work in intelligent
-                supply-chain systems, AI-powered trading,
-                cybersecurity, Generative AI, and computer vision.
+                EV supply-chain systems, AI-powered trading,
+                and AI-driven cybersecurity.
               </p>
             </div>
 

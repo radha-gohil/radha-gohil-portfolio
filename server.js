@@ -1,3 +1,4 @@
+
 import express from "express";
 import cors from "cors";
 import nodemailer from "nodemailer";
@@ -56,11 +57,16 @@ function isValidEmail(email) {
 
 // Portfolio contact form
 app.post("/api/contact", contactRateLimit, async (req, res) => {
-  const name = typeof req.body?.name === "string" ? req.body.name.trim() : "";
+  const name =
+    typeof req.body?.name === "string" ? req.body.name.trim() : "";
+
   const email =
     typeof req.body?.email === "string" ? req.body.email.trim() : "";
+
   const message =
-    typeof req.body?.message === "string" ? req.body.message.trim() : "";
+    typeof req.body?.message === "string"
+      ? req.body.message.trim()
+      : "";
 
   if (!name || !email || !message) {
     return res.status(400).json({
@@ -98,17 +104,20 @@ app.post("/api/contact", contactRateLimit, async (req, res) => {
           pass: process.env.EMAIL_PASS,
         },
       });
+
       senderAddress = process.env.EMAIL_USER;
     } else {
-      // Ethereal is for local development/testing only. It does not deliver
-      // messages to the real inbox.
+      // Ethereal is for local development/testing only.
+      // It does not deliver messages to the real inbox.
       if (process.env.NODE_ENV === "production") {
         return res.status(503).json({
-          error: "Contact email is not configured. Please use the email link instead.",
+          error:
+            "Contact email is not configured. Please use the email link instead.",
         });
       }
 
       const testAccount = await nodemailer.createTestAccount();
+
       transporter = nodemailer.createTransport({
         host: "smtp.ethereal.email",
         port: 587,
@@ -118,7 +127,9 @@ app.post("/api/contact", contactRateLimit, async (req, res) => {
           pass: testAccount.pass,
         },
       });
+
       senderAddress = testAccount.user;
+
       console.log("Using Ethereal SMTP for local testing.");
     }
 
@@ -131,13 +142,31 @@ app.post("/api/contact", contactRateLimit, async (req, res) => {
       to: "radhagohil999@gmail.com",
       replyTo: email,
       subject: `Portfolio Contact: Message from ${name}`,
-      text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
+
+      text: `Name: ${name}
+Email: ${email}
+
+Message:
+${message}`,
+
       html: `
         <h3>New Message from Portfolio</h3>
-        <p><strong>Name:</strong> ${safeName}</p>
-        <p><strong>Email:</strong> ${safeEmail}</p>
-        <p><strong>Message:</strong></p>
-        <p style="white-space: pre-line; background-color: #f5f5f5; padding: 15px; border-radius: 5px;">${safeMessage}</p>
+
+        <p>
+          <strong>Name:</strong> ${safeName}
+        </p>
+
+        <p>
+          <strong>Email:</strong> ${safeEmail}
+        </p>
+
+        <p>
+          <strong>Message:</strong>
+        </p>
+
+        <p style="white-space: pre-line; background-color: #f5f5f5; padding: 15px; border-radius: 5px;">
+          ${safeMessage}
+        </p>
       `,
     };
 
@@ -145,6 +174,7 @@ app.post("/api/contact", contactRateLimit, async (req, res) => {
 
     if (!(process.env.EMAIL_USER && process.env.EMAIL_PASS)) {
       const previewUrl = nodemailer.getTestMessageUrl(info);
+
       console.log(`[TEST INBOX] Preview email: ${previewUrl}`);
 
       return res.status(200).json({
@@ -160,6 +190,7 @@ app.post("/api/contact", contactRateLimit, async (req, res) => {
     });
   } catch (error) {
     console.error("Contact email error:", error);
+
     return res.status(500).json({
       error: "Failed to send message. Please try again later.",
     });
